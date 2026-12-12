@@ -1,0 +1,24 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "smarfle/before-after",
+	"version": "1.0.0",
+	"title": "Smarfle before & after",
+	"category": "media",
+	"icon": "images-alt2",
+	"description": "Before and after photos from your real jobs, chosen in Smarfle, with filters by service and city.",
+	"keywords": [ "before after", "gallery", "photos", "portfolio", "smarfle" ],
+	"textdomain": "smarfle-before-after",
+	"attributes": {
+		"heading": { "type": "string", "default": "" },
+		"layout": { "type": "string", "default": "pairs", "enum": [ "pairs", "slider" ] },
+		"count": { "type": "number", "default": 9 },
+		"service": { "type": "string", "default": "" },
+		"city": { "type": "string", "default": "" },
+		"showFilters": { "type": "boolean", "default": true },
+		"showCaptions": { "type": "boolean", "default": true }
+	},
+	"supports": { "html": false, "align": [ "wide", "full" ] },
+	"editorScript": "smarfle-before-after-editor",
+	"editorStyle": "smarfle-before-after"
+}
